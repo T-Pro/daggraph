@@ -28,11 +28,11 @@
     "regularity": "^0.5.1",
     "sleep": "^5.1.1",
     "string-search": "^1.2.0",
-    "update-notifier": "^2.3.0"
+    "update-notifier": "^7.3.1"
   },
   "devDependencies": {
-    "eslint": "^4.12.0",
-    "xo": "^0.18.2"
+    "eslint": "^10.16.0",
+    "xo": "^5.0.1"
   },
   "repository": {
     "type": "git",
